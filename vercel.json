@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "src": "sql_quest.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "sql_quest.py"
+    }
+  ]
+}
